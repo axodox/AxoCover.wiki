@@ -12,7 +12,7 @@ Why so many old/odd requirements? To be compatible with Visual Studio 2012+ upwa
 
 # Clone the code
 Fork project on GitHub with the fork button, then using your favorite git client:
-git clone https://github.com/<username>/AxoCover
+`git clone https://github.com/_username_/AxoCover`
 
 # Building the project
 Go to the source directory open AxoCover.sln and build.
