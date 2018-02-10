@@ -1,5 +1,7 @@
+While I try to resolve issues and add features, I do not have the time to do everything, so I provide a guide here how you could build AxoCover and fix issues and add features yourself.
+
 # Recommended knowledge
-- working knowledge of C#
+- Working knowledge of C#
 - XAML/WPF experience is useful - used by Visual Studio UI
 - AxoCover has a little C++ code, but you will probably not touch it
 
