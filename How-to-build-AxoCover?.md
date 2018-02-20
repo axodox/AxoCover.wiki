@@ -20,5 +20,5 @@ Fork project on GitHub with the fork button, then using your favorite git client
 Go to the source directory open AxoCover.sln and build.
 
 # Debugging
-Debugging / staring AxoCover project might fail at first, because of environment differences. To overcome this please open project settings, go to Debug, select _Start external program_, and point it to your Visual Studio installation, e.g. `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\devenv.exe`. This installation can be a different version than what is used to build AxoCover, so you can build your VS2012 Pro based issue from VS2017 Community.
+Debugging / starting AxoCover project might fail at first, because of environment differences. To overcome this please open project settings, go to Debug, select _Start external program_, and point it to your Visual Studio installation, e.g. `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\devenv.exe`. This installation can be a different version than what is used to build AxoCover, so you can build your VS2012 Pro based issue from VS2017 Community.
 Also you can set the command line arguments to `/rootsuffix Exp`, this allows to you to experiment without messing up your production setup of Visual Studio.
