@@ -1,4 +1,4 @@
-This guide is about **debugging issues without building the code**. This allows to analyze hard to reproduce issues without having the required build environment. If you want to build the code yourself, or want to perform the fix after an analysis, please refer to [this](Building-the-code.md).
+This guide is about **debugging issues without building the code**. This allows to analyze hard to reproduce issues without having the required build environment. If you want to build the code yourself, or want to perform the fix after an analysis, please refer to [this](Building-the-code).
 
 # Preparation
 To debug something in .Net you generally need the following:
