@@ -12,7 +12,7 @@ It is very important that these three must be for the same version of the applic
 Fortunately you can get all of these very easily:
 - Go to [releases](https://github.com/axodox/AxoCover/releases).
 - Select the version you want to debug.
-- Then download the _AxoCover.vsix_, and the corresponding _Source Code zip_.
+- Then download the _AxoCover-debug.vsix_, and the corresponding _Source Code zip_.
 - Install the VSIX file, start Visual Studio and verify that the version installed is the same (see the build version at the bottom of _Settings / Feedback_ in AxoCover). **Note: if you have a newer version already you must remove it first. You must also ensure that in AxoCover Settings you disable the Install updates automatically in Releases and updates, since it can replace your installed version based on the settings.**
 - Extract the PDB files from the VSIX, these establish mapping between the source code and the executable. VSIX are in fact zip files, so you can just rename them to zip and extract, or use 7Zip which recognizes VSIX files even without renaming.
 - Also extract he source code.
